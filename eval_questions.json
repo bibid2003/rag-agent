@@ -1,0 +1,12 @@
+[
+  {"question": "How do I recover after pressing the emergency stop?", "source": "safety.md"},
+  {"question": "What is the maximum payload?", "source": "safety.md"},
+  {"question": "What does fault E07 mean?", "source": "troubleshooting.md"},
+  {"question": "The robot buzzes while holding position", "source": "troubleshooting.md"},
+  {"question": "What are the default PID gains?", "source": "setup.md"},
+  {"question": "Which TCP port does the controller use?", "source": "setup.md"},
+  {"question": "How often should I grease the rails?", "source": "maintenance.md"},
+  {"question": "When should the belts be replaced?", "source": "maintenance.md"},
+  {"question": "What power supply and breaker does it need?", "source": "setup.md"},
+  {"question": "How long does homing take?", "source": "setup.md"}
+]
