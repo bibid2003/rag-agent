@@ -1,5 +1,7 @@
 # RAG Agent — chat with your documents
 
+[![tests](https://github.com/bibid2003/rag-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/bibid2003/rag-agent/actions/workflows/tests.yml)
+
 A small, dependency-light Python project: an LLM agent that answers questions about a
 folder of documents using retrieval-augmented generation (RAG), with cited sources.
 
